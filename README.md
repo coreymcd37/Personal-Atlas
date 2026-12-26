@@ -1,8 +1,8 @@
 # Personal Atlas
 
-[![MIT license](https://img.shields.io/github/license/coreymcd37/Personal-Atlas?style=flat-square)](LICENSE)
+[![MIT license](https://img.shields.io/github/license/coreymcdaniel/Personal-Atlas?style=flat-square)](LICENSE)
 [![Node 22](https://img.shields.io/badge/node-22-339933?style=flat-square&logo=node.js&logoColor=white)](package.json)
-[![Help wanted](https://img.shields.io/github/issues/coreymcd37/Personal-Atlas/help%20wanted?style=flat-square&color=008672)](https://github.com/coreymcd37/Personal-Atlas/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+[![Help wanted](https://img.shields.io/github/issues/coreymcdaniel/Personal-Atlas/help%20wanted?style=flat-square&color=008672)](https://github.com/coreymcdaniel/Personal-Atlas/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
 
 A free 3D globe for the places you have lived, the places you have been, and the places you still want to go.
 
@@ -53,7 +53,7 @@ Open the address the terminal prints.
 
 I cannot finish the easy version of this by myself. If you code, design, write, or test, I want the help.
 
-Look at the [issues](https://github.com/coreymcd37/Personal-Atlas/issues). Start with **help wanted**. If this is your first time, start with **good first issue**.
+Look at the [issues](https://github.com/coreymcdaniel/Personal-Atlas/issues). Start with **help wanted**. If this is your first time, start with **good first issue**.
 
 If you make a copy for yourself, or you fix something, tell me. Open an issue or a pull request and say what you changed. I read them.
 

@@ -6,7 +6,7 @@
   "author": "Corey McDaniel",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/coreymcd37/Personal-Atlas.git"
+    "url": "git+https://github.com/coreymcdaniel/Personal-Atlas.git"
   },
   "sideEffects": false,
   "type": "module",
